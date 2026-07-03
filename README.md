@@ -1,5 +1,6 @@
 # Fitness-Tracker
 Fitness Tracker
+Demo Link: https://fitnes-stracker.streamlit.app/
 
 # 🏋️ Personal Fitness Tracker
 
